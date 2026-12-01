@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Exoplanet Neighborhood](https://imgs.xkcd.com/comics/exoplanet_neighborhood.png)
+![XKCD # - Enlightenment](https://imgs.xkcd.com/comics/enlightenment.png)
 <!-- XKCD_END -->
 
 <!--
