@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Gravity Wells](https://imgs.xkcd.com/comics/gravity_wells.png)
+![XKCD # - How to Send a File](https://imgs.xkcd.com/comics/how_to_send_a_file.png)
 <!-- XKCD_END -->
 
 <!--
