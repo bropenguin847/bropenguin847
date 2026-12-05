@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - How to Send a File](https://imgs.xkcd.com/comics/how_to_send_a_file.png)
+![XKCD # - Firefox and Witchcraft - The Connection?](https://imgs.xkcd.com/comics/firefox_wicca.png)
 <!-- XKCD_END -->
 
 <!--
