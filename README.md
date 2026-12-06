@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Firefox and Witchcraft - The Connection?](https://imgs.xkcd.com/comics/firefox_wicca.png)
+![XKCD # - Haunted House](https://imgs.xkcd.com/comics/haunted_house.png)
 <!-- XKCD_END -->
 
 <!--
