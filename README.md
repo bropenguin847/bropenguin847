@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Solar Protons](https://imgs.xkcd.com/comics/solar_protons.png)
+![XKCD # - Phone Security](https://imgs.xkcd.com/comics/phone_security.png)
 <!-- XKCD_END -->
 
 <!--
