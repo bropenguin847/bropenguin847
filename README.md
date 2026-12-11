@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Quantum Vacuum Virtual Plasma](https://imgs.xkcd.com/comics/quantum_vacuum_virtual_plasma.png)
+![XKCD # - Horoscopes](https://imgs.xkcd.com/comics/horoscopes.png)
 <!-- XKCD_END -->
 
 <!--
