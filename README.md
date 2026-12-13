@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Lorenz](https://imgs.xkcd.com/comics/shouldnt_be_hard.png)
+![XKCD # - Egg Drop Failure](https://imgs.xkcd.com/comics/egg_drop_failure.png)
 <!-- XKCD_END -->
 
 <!--
