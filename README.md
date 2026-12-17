@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - 1337: Part 4](https://imgs.xkcd.com/comics/1337_part_4.png)
+![XKCD # - For the Sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
 <!-- XKCD_END -->
 
 <!--
