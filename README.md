@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Vaccine Tracker](https://imgs.xkcd.com/comics/vaccine_tracker.png)
+![XKCD # - Emotion](https://imgs.xkcd.com/comics/emotion.png)
 <!-- XKCD_END -->
 
 <!--
