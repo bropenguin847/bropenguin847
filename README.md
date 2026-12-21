@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Emotion](https://imgs.xkcd.com/comics/emotion.png)
+![XKCD # - Binary Heart](https://imgs.xkcd.com/comics/binary_heart.jpg)
 <!-- XKCD_END -->
 
 <!--
