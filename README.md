@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Juno](https://imgs.xkcd.com/comics/juno.png)
+![XKCD # - Shadow Biosphere](https://imgs.xkcd.com/comics/shadow_biosphere.png)
 <!-- XKCD_END -->
 
 <!--
