@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Shadow Biosphere](https://imgs.xkcd.com/comics/shadow_biosphere.png)
+![XKCD # - Freemanic Paracusia](https://imgs.xkcd.com/comics/freemanic_paracusia.png)
 <!-- XKCD_END -->
 
 <!--
