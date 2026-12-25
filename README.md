@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Freemanic Paracusia](https://imgs.xkcd.com/comics/freemanic_paracusia.png)
+![XKCD # - Playing Devil's Advocate to Win](https://imgs.xkcd.com/comics/global_warming.png)
 <!-- XKCD_END -->
 
 <!--
