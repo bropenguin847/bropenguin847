@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Los Alamos](https://imgs.xkcd.com/comics/los_alamos.png)
+![XKCD # - Altitude](https://imgs.xkcd.com/comics/altitude.png)
 <!-- XKCD_END -->
 
 <!--
