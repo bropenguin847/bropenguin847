@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Altitude](https://imgs.xkcd.com/comics/altitude.png)
+![XKCD # - Metallurgy](https://imgs.xkcd.com/comics/metallurgy.png)
 <!-- XKCD_END -->
 
 <!--
