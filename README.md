@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Crazy Straws](https://imgs.xkcd.com/comics/crazy_straws.png)
+![XKCD # - Depth](https://imgs.xkcd.com/comics/depth.png)
 <!-- XKCD_END -->
 
 <!--
