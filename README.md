@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Obituary Editor](https://imgs.xkcd.com/comics/obituary_editor.png)
+![XKCD # - Stove Ownership](https://imgs.xkcd.com/comics/stove_ownership.png)
 <!-- XKCD_END -->
 
 <!--
