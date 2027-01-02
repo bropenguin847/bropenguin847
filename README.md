@@ -67,7 +67,7 @@ I'm always excited to grow and learn more. 🌱
 ---
 ### Daily XKCD
 <!-- XKCD_START -->
-![XKCD # - Stove Ownership](https://imgs.xkcd.com/comics/stove_ownership.png)
+![XKCD # - Metamaterials](https://imgs.xkcd.com/comics/metamaterials.png)
 <!-- XKCD_END -->
 
 <!--
